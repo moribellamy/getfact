@@ -1,0 +1,13 @@
+.claude/
+/build/
+/cmake-build-*/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/

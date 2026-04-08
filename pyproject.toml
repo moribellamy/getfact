@@ -1,0 +1,21 @@
+[project]
+name = "getfact-scripts"
+version = "0.0.0"
+requires-python = ">=3.12"
+dependencies = ["tabulate"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]
+
+[project.scripts]
+build = "scripts.build:main"
+test = "scripts.test:main"
+lint = "scripts.lint:main"
+bench = "scripts.bench:main"
+main = "scripts.main:main"
+semiprime = "scripts.semiprime:main"
+gauntlet = "scripts.gauntlet:main"
